@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #050816;
+  color: white;
+}
+
+.pagina {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.cabecalho {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.icone-espaco {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+.conteudo {
+  display: grid;
+  gap: 20px;
+}
+
+.caixa-formulario,
+.caixa-resultado,
+.caixa-tabela {
+  background: #0d132b;
+  border: 1px solid #24345c;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.botao {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: #2563eb;
+}
+
+.mensagem {
+  margin-top: 10px;
+  min-height: 20px;
+}
+
+.resultado img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  display: block;
+  margin-top: 10px;
+}
+
+.cartao-resultado {
+  line-height: 1.6;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.tabela th,
+.tabela td {
+  border: 1px solid #24345c;
+  padding: 10px;
+  text-align: left;
+}
+
+.botao-excluir {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #dc2626;
+  color: white;
+  cursor: pointer;
+}
+
+.botao-excluir:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 700px) {
+  .tabela {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site do Espaço</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pagina">
+    <header class="cabecalho">
+      <img class="icone-espaco" src="img/foguete.svg" alt="Ícone de foguete">
+      <h1>Consulta Espacial NASA</h1>
+      <p>Pesquise a imagem astronômica do dia pela data.</p>
+    </header>
+
+    <main class="conteudo">
+      <section class="caixa-formulario">
+        <h2>Buscar imagem</h2>
+        <form id="formularioBusca" class="formulario">
+          <label for="data">Escolha uma data:</label>
+          <input type="date" id="data" name="data">
+          <button type="submit" class="botao">Buscar</button>
+        </form>
+        <p id="mensagem" class="mensagem"></p>
+      </section>
+
+      <section class="caixa-resultado">
+        <h2>Resultado</h2>
+        <div id="resultado" class="resultado"></div>
+      </section>
+
+      <section class="caixa-tabela">
+        <h2>Histórico salvo</h2>
+        <table class="tabela">
+          <thead>
+            <tr>
+              <th>Data</th>
+              <th>Título</th>
+              <th>Tipo</th>
+              <th>Autor</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody id="corpoTabela"></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
